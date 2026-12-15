@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7ed">
+  <meta name="description" content="Safe, educational, and affordable toys for kids ages 3-12 in Lapu-Lapu City.">
+  <title>LaroLand Toys Shop | Fun Toys for Kids</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="LaroLand home">🧸 LaroLand</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="button cart-button" id="openCartButton" type="button" aria-haspopup="dialog" aria-controls="cartModal">
+      🛒 Cart <span class="cart-count" id="cartCount" aria-label="0 items in cart">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Big smiles start with play</p>
+        <h1>Fun Toys.<br>Happy Kids.</h1>
+        <p>Safe, educational, and affordable toys for ages 3-12. Free delivery in Lapu-Lapu City for orders over ₱1,000!</p>
+        <a class="button button-light" href="#shop">Shop Now <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-toy" aria-hidden="true">🧸</div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <p class="eyebrow">Find your next favorite</p>
+        <h2>Shop our toys</h2>
+        <p>Play, learn, and imagine with a toy for every little personality.</p>
+      </div>
+      <div class="shop-controls">
+        <label class="search-wrap">
+          <span class="visually-hidden">Search toys</span>
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search toys..." autocomplete="off">
+        </label>
+        <div class="filter-buttons" role="group" aria-label="Filter products by category">
+          <button class="filter-button active" type="button" data-category="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-category="educational" aria-pressed="false">Educational</button>
+          <button class="filter-button" type="button" data-category="action" aria-pressed="false">Action</button>
+          <button class="filter-button" type="button" data-category="dolls" aria-pressed="false">Dolls</button>
+          <button class="filter-button" type="button" data-category="vehicles" aria-pressed="false">Vehicles</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-toy" aria-hidden="true">🪁</div>
+      <div class="about-content">
+        <p class="eyebrow">Made for little imaginations</p>
+        <h2>A little shop with a lot of heart.</h2>
+        <p>LaroLand is a small local toy shop in Lapu-Lapu City, Cebu. We believe play helps kids grow, learn, and make happy memories. That’s why we choose safe, non-toxic toys that parents and teachers can feel good about.</p>
+        <ul class="benefit-list">
+          <li><span aria-hidden="true">✓</span> 100% Safe &amp; Non-toxic</li>
+          <li><span aria-hidden="true">✓</span> Ages 3-12</li>
+          <li><span aria-hidden="true">✓</span> Cash on Delivery Available</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">We’re happy to help</p>
+        <h2>Come say hello!</h2>
+        <p>Questions about a toy or delivery? Get in touch.</p>
+      </div>
+      <div class="contact-grid">
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">📍</span>
+          <h3>Visit us</h3>
+          <p>Lapu-Lapu City, Cebu, Philippines</p>
+        </article>
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">📞</span>
+          <h3>Call us</h3>
+          <p><a href="tel:09123456789">0912-345-6789</a></p>
+        </article>
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">✉️</span>
+          <h3>Email us</h3>
+          <p><a href="mailto:laroland@example.com">laroland@example.com</a></p>
+        </article>
+        <article class="contact-card">
+          <span class="contact-icon" aria-hidden="true">🕘</span>
+          <h3>Store hours</h3>
+          <p>Open Daily 9AM-8PM</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <section class="cart-panel">
+      <div class="cart-header">
+        <h2 id="cartTitle">Your Cart <span aria-hidden="true">🛒</span></h2>
+        <button class="icon-button" id="closeCartIcon" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items" id="cartItems" aria-live="polite"></div>
+      <div class="cart-summary">
+        <span>Total</span>
+        <strong id="cartTotal">₱0</strong>
+      </div>
+      <div class="cart-actions">
+        <button class="button button-primary" id="checkoutButton" type="button">Checkout (COD)</button>
+        <button class="button button-secondary" id="closeCartButton" type="button">Close</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <a class="footer-logo" href="#home">🧸 LaroLand</a>
+    <p>© 2026 LaroLand Toys Shop | SAD Final Exam - Janice</p>
+    <a class="back-to-top" href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>

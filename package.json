@@ -1,0 +1,10 @@
+{
+  "name": "laroland-toys-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"const fs = require('node:fs'); const files = ['index.html', 'style.css', 'script.js']; const missing = files.filter((file) => !fs.existsSync(file)); if (missing.length) { console.error('Missing required files: ' + missing.join(', ')); process.exit(1); } console.log('Build check passed.');\"",
+    "test": "node --check script.js",
+    "lint": "node --check script.js"
+  }
+}
